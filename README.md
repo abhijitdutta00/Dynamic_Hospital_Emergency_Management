@@ -1,4 +1,12 @@
+Title :
 Dynamic Hospital Emergency Patient Management
+Project Description : 
+
+The Dynamic Hospital Emergency Patient Management System is a Python-based console application designed to manage emergency patients in a hospital efficiently. The system prioritizes patients based on their medical severity, waiting time, and age, ensuring that patients who require urgent medical attention receive treatment first.
+
+The project uses a Priority Queue (Heap Data Structure) to dynamically manage patient priorities and assign patients to available doctors according to their specializations.
+
+It also simulates treatment duration, doctor availability, patient waiting times, and treatment completion using a simulated hospital clock starting at 09:00 AM.
 
 How to run:
 1. Open this folder in VS Code.
