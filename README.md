@@ -27,4 +27,3 @@ Data structures:
 - Priority queue: uses Python heapq.
 - Dictionaries: store patient and doctor records.
 
-No external libraries are required. This is an educational simulation.
